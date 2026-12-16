@@ -1,0 +1,6 @@
+bitcu-hf-repo-probe
+Copyright (c) 2026 Bitcopper Tech SpA
+
+This project reads the public HTTP API of the Hugging Face Hub. It uses only the Python standard library.
+
+This project is independent. It is not affiliated with, sponsored by or endorsed by Hugging Face.

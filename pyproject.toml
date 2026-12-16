@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitcu-hf-repo-probe"
+version = "0.1.0"
+description = "Read-only probe of a Hugging Face model repository at a pinned commit: file list, sizes and verified hashes."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Bitcopper Tech SpA" }]
+dependencies = []
+
+[project.scripts]
+hf-repo-probe = "hf_repo_probe.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
